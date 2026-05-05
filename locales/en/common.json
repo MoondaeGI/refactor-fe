@@ -1,0 +1,13 @@
+{
+  "button": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "search": "Search",
+    "confirm": "Confirm"
+  },
+  "error": {
+    "required": "This field is required.",
+    "network": "A network error occurred."
+  }
+}
